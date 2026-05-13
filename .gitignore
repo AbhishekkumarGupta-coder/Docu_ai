@@ -1,0 +1,23 @@
+# Environment variables (NEVER commit your API key!)
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+htmlcov/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Docker volumes data
+data/
+uploads/
+
+# IDE
+.vscode/
+.idea/
