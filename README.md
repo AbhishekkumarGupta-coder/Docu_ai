@@ -10,14 +10,6 @@
 
 A full-stack web application that allows users to upload PDF documents, audio, and video files, then interact with an AI-powered chatbot to ask questions, get summaries, and navigate content via timestamps.
 
----
-
-## 🎥 Demo Video
-
-> 📺 [Watch Walkthrough on YouTube](https://youtube.com/your-link-here)
-
----
-
 ## ✨ Features
 
 | Feature | Description |
